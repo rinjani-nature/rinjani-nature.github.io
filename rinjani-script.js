@@ -45,3 +45,17 @@ if (form) {
       encodeURIComponent(lines.join("\n"));
   });
 }
+
+// Arrows for the review cards
+const reviews = document.querySelector(".reviews");
+
+document.querySelectorAll(".slide-btn").forEach((button) => {
+  button.addEventListener("click", () => {
+    const card = reviews.querySelector("li");
+    const step = card.offsetWidth + 14;
+    reviews.scrollBy({
+      left: step * Number(button.dataset.slide),
+      behavior: "smooth",
+    });
+  });
+});

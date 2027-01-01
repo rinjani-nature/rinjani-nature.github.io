@@ -362,31 +362,110 @@ details p {
 }
 
 /* ========== 6. HOME: REVIEWS, GALLERY, BLOG, CONTACT ========== */
-.review-head {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
+.review-row {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
   gap: 24px;
-  flex-wrap: wrap;
+  margin: 28px 0 16px;
+}
+.rating-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 12px;
+  border-radius: 4px;
+  background: var(--mist);
+  font-size: 0.92rem;
+  text-align: center;
+}
+.rating-score {
+  color: var(--forest);
+  font-size: 2.8rem;
+  font-weight: 750;
+  font-stretch: 80%;
+  line-height: 1;
+}
+.rating-box a {
+  margin-top: 10px;
+  font-weight: 600;
+}
+.dots {
+  color: #00875a;
+  letter-spacing: 2px;
+}
+.review-slider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
 }
 .reviews {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0 48px;
-  margin: 28px 0 20px;
+  display: flex;
+  flex: 1;
+  gap: 14px;
+  min-width: 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.reviews::-webkit-scrollbar {
+  display: none;
 }
 .reviews li {
-  padding: 22px 0;
-  border-top: 3px solid var(--lime);
+  flex: 0 0 calc((100% - 28px) / 3);
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  scroll-snap-align: start;
 }
-.who {
-  margin-top: 10px;
+.reviewer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
   color: var(--grey);
-  font-size: 0.95rem;
+  font-size: 0.85rem;
+  line-height: 1.35;
 }
-.who strong {
-  margin-right: 10px;
+.reviewer p {
+  min-width: 0;
+}
+.reviewer strong {
+  display: block;
+  overflow: hidden;
   color: var(--ink);
+  font-size: 0.95rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.initial {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--forest);
+  color: #fff;
+  font-weight: 600;
+}
+.slide-btn {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--forest);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.slide-btn:hover {
+  background: var(--mist);
 }
 .gallery {
   display: grid;
@@ -739,6 +818,9 @@ th {
 
 /* ========== 11. TABLET ========== */
 @media (max-width: 960px) {
+  .reviews li {
+    flex-basis: calc((100% - 14px) / 2);
+  }
   .trek {
     grid-template-columns: 150px 1fr;
     align-items: start;
@@ -815,6 +897,30 @@ th {
     grid-template-columns: 1fr;
     gap: 12px;
   }
+  .review-row {
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 10px;
+  }
+  .rating-box {
+    padding: 12px 6px;
+    font-size: 0.8rem;
+  }
+  .rating-score {
+    font-size: 2.1rem;
+  }
+  .rating-box .dots {
+    letter-spacing: 0;
+  }
+  .reviews {
+    gap: 10px;
+  }
+  .reviews li {
+    flex-basis: 88%;
+    padding: 14px;
+  }
+  .slide-btn {
+    display: none;
+  }
   .hero {
     align-items: start;
     min-height: 600px;
@@ -843,7 +949,6 @@ th {
   }
   .included ul,
   .steps,
-  .reviews,
   .post-grid,
   .contact,
   .two-lists,
