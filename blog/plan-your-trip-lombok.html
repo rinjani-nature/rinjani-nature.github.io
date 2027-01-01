@@ -1,260 +1,348 @@
-<!DOCTYPE html>
-<html lang="en-NL">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Plan Your Trip to Lombok | Rinjani Nature</title>
-    <meta name="description" content="Planning a trip to Lombok from the Netherlands? Discover expert tips on flights from Amsterdam, Rinjani trekking packages, visas, and itineraries.">
-    <meta name="keywords" content="plan your trip Lombok, Lombok travel guide, Rinjani trekking Netherlands, Visa on Arrival Indonesia Dutch citizens">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <link rel="stylesheet" href="../style.css">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Plan your trip to Lombok | Rinjani Nature</title>
+    <meta
+      name="description"
+      content="Flights, visa, season and packing for a first trip to Lombok and Mount Rinjani."
+    />
+    <link
+      rel="canonical"
+      href="https://rinjaninature.com/blog/plan-your-trip-lombok.html"
+    />
+    <link
+      rel="icon"
+      href="../images/favicon.png"
+    />
+    <meta
+      property="og:title"
+      content="Plan your trip to Lombok | Rinjani Nature"
+    />
+    <meta
+      property="og:description"
+      content="Flights, visa, season and packing for a first trip to Lombok and Mount Rinjani."
+    />
+    <meta
+      property="og:type"
+      content="article"
+    />
+    <meta
+      property="og:url"
+      content="https://rinjaninature.com/blog/plan-your-trip-lombok.html"
+    />
+    <meta
+      property="og:image"
+      content="https://rinjaninature.com/images/waterfall.webp"
+    />
+    <link
+      rel="stylesheet"
+      href="../style.css"
+    />
+    <script
+      src="../script.js"
+      defer
+    ></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Plan your trip to Lombok",
+        "description": "Flights, visa, season and packing for a first trip to Lombok and Mount Rinjani.",
+        "image": "https://rinjaninature.com/images/waterfall.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Rinjani Nature"
+        },
+        "datePublished": "2026-01-10",
+        "dateModified": "2027-01-01",
+        "mainEntityOfPage": "https://rinjaninature.com/blog/plan-your-trip-lombok.html"
+      }
+    </script>
+  </head>
+  <body>
+    <a
+      class="skip"
+      href="#main"
+      >Skip to content</a
+    >
 
-    <style>
-        :root {
-            --primary-color: #e67e22;
-            --dark-color: #2c3e50;
-            --light-bg: #f8f9fa;
-        }
+    <!-- NOTICE -->
+    <p class="notice">
+      Rinjani is closed from 1 January to 31 March every year. Book now for treks from
+      April.
+    </p>
 
-        .page-hero {
-            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../images/Trip-Lombok.jpg') center/cover no-repeat;
-            height: 50vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: #fff;
-            margin-top: 0; 
-        }
-        
-        .page-hero h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem; color: #fff; }
-        .page-hero p { font-family: 'Montserrat', sans-serif; font-size: 1.2rem; color: #fff; }
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a
+          href="../index.html"
+          class="logo"
+          ><img
+            src="../images/logo.webp"
+            alt="Rinjani Nature home"
+            width="640"
+            height="223"
+        /></a>
+        <button
+          class="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          Menu
+        </button>
+        <nav
+          id="menu"
+          class="menu"
+          aria-label="Main"
+        >
+          <ul>
+            <li><a href="../index.html#packages">Treks</a></li>
+            <li><a href="../index.html#reviews">Reviews</a></li>
+            <li><a href="../index.html#gallery">Gallery</a></li>
+            <li>
+              <a
+                href="../blog/blog-list.html"
+                aria-current="page"
+                >Blog</a
+              >
+            </li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px; }
-        
-        .info-card { background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s; border-bottom: 3px solid var(--primary-color); }
-        .info-card:hover { transform: translateY(-5px); }
-        .info-card h3 { color: var(--dark-color); margin-bottom: 15px; display: flex; align-items: center; gap: 10px; font-family: 'Playfair Display', serif; }
-        .info-card i { color: var(--primary-color); }
-
-        .logistics-box { background: #fff; border: 1px solid #eee; padding: 30px; border-radius: 10px; display: flex; flex-wrap: wrap; gap: 30px; align-items: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
-        .logistics-img { flex: 1; min-width: 250px; }
-        .logistics-img img { width: 100%; height: auto; border-radius: 8px; object-fit: cover; }
-        .logistics-content { flex: 2; min-width: 300px; }
-        
-        .tips-list { list-style: none; padding: 0; margin-top: 15px; }
-        .tips-list li { margin-bottom: 12px; display: flex; align-items: flex-start; gap: 10px; }
-        .tips-list li i { color: #27ae60; margin-top: 5px; }
-
-        .cta-box { background: var(--dark-color); color: #fff; padding: 60px 20px; text-align: center; border-radius: 10px; }
-        .cta-btn { display: inline-block; background: var(--primary-color); color: #fff; padding: 15px 40px; border-radius: 5px; font-weight: bold; margin-top: 25px; text-decoration: none; transition: 0.3s; }
-        .cta-btn:hover { background: #d35400; color: #fff; }
-
-        @media (max-width: 768px) {
-            .page-hero h1 { font-size: 2rem; }
-            .logistics-box { flex-direction: column; }
-        }
-    </style>
-</head>
-<body>
-
-    <div class="top-header">
-        <div class="container">
-            <div class="top-socials">
-                <a href="https://www.facebook.com/share/1CvHGH2sDf/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                <a href="https://youtube.com/@channelku77?si=j6bjl2JyQpG0AMhy" target="_blank"><i class="fab fa-youtube"></i></a>
-                <a href="https://www.tiktok.com/@rinjani_nature" target="_blank"><i class="fab fa-tiktok"></i></a>
-                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
-            </div>
+    <main id="main">
+      <article class="wrap article">
+        <header>
+          <p class="crumb"><a href="blog-list.html">All articles</a></p>
+          <h1>Plan your trip to Lombok</h1>
+          <p class="lead">
+            Flights, visa, season and packing for a first trip to Lombok and Mount
+            Rinjani.
+          </p>
+          <p class="small">
+            Published <time datetime="2026-01-10">10 January 2026</time>, updated
+            <time datetime="2027-01-01">1 January 2027</time>
+          </p>
+        </header>
+        <img
+          src="../images/waterfall.webp"
+          alt="Waterfall falling into a clear pool on Lombok"
+          width="1000"
+          height="1333"
+          class="article-photo"
+        />
+        <div class="prose">
+          <p>
+            Lombok sits next to Bali, with quieter roads, Sasak villages, long beaches and
+            Mount Rinjani (3,726 m). The Gili Islands are a short boat ride away and make
+            a good place to rest after the trek.
+          </p>
+          <h2>Getting here from Europe</h2>
+          <p>
+            There are no direct flights from Europe to Lombok (LOP). These are the usual
+            ways:
+          </p>
+          <ul>
+            <li>
+              <strong>Via Jakarta:</strong> fly to Jakarta, then take a domestic flight of
+              about 2 hours.
+            </li>
+            <li>
+              <strong>Via Bali:</strong> fly to Bali, then take a 30-minute flight, or a
+              fast boat from Padang Bai to Bangsal.
+            </li>
+            <li><strong>Via Singapore:</strong> connect to a flight to Lombok.</li>
+          </ul>
+          <h2>Visa</h2>
+          <p>
+            Dutch citizens and most other EU nationals can get a Visa on Arrival. It costs
+            IDR 500,000, is valid for 30 days and can be extended once. You can also buy
+            it online at <a href="https://evisa.imigrasi.go.id/">evisa.imigrasi.go.id</a>.
+            Fill in the free All Indonesia arrival card within 3 days before you land.
+            Check the official site before you travel, because rules can change.
+          </p>
+          <h2>When to come</h2>
+          <p>
+            The trails are open from 1 April to 31 December. April to November is the
+            drier season. July and August are the busiest months, so book early. See our
+            <a href="blog-best-time.html">month-by-month guide</a>.
+          </p>
+          <h2>What to bring</h2>
+          <ul>
+            <li>Sturdy hiking boots</li>
+            <li>A warm jacket: the summit can drop to 0 to 5°C</li>
+            <li>Headlamp, sunscreen and personal medicine</li>
+            <li>Type C or F plugs work here, the same as in most of Europe</li>
+          </ul>
+          <h2>Need help with your plan?</h2>
+          <p>
+            If you want to combine Rinjani with the Gili Islands or the waterfalls of
+            North Lombok, send us your dates on WhatsApp and we will help you put the days
+            together.
+          </p>
         </div>
-    </div>
+        <aside class="article-end">
+          <h2>Ready to choose a trek?</h2>
+          <ul class="other">
+            <li>
+              <a href="../packages/package-summit-lake.html">3D2N Summit and lake</a
+              ><span>from $220</span>
+            </li>
+            <li>
+              <a href="../packages/package-summit-attack.html">2D1N Sembalun summit</a
+              ><span>from $190</span>
+            </li>
+            <li>
+              <a href="../packages/package-crater-rim.html">2D1N Senaru crater rim</a
+              ><span>from $190</span>
+            </li>
+            <li>
+              <a href="../packages/package-4d3n-sembalun.html"
+                >4D3N Summit and lake camp</a
+              ><span>from $250</span>
+            </li>
+          </ul>
+          <a
+            class="btn"
+            href="https://wa.me/6282341888797?text=Hello%20Rinjani%20Nature%2C%20I%20read%20your%20article%20%E2%80%9CPlan%20your%20trip%20to%20Lombok%E2%80%9D%20and%20have%20a%20question."
+            target="_blank"
+            rel="noopener"
+            ><svg
+              class="icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+              /></svg
+            >Ask us on WhatsApp</a
+          >
+        </aside>
+      </article>
+    </main>
 
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="../index.html" class="logo">
-                <img src="../images/logoexpedition.png" alt="Logo" class="nav-logo-img"> 
-                RINJANI<span class="highlight">NATURE</span>
-            </a>
-            
-            <ul class="nav-links">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../index.html#packages">Packages</a></li>
-                <li><a href="../index.html#info-section">Info</a></li>
-                <li><a href="blog-list.html">Blog</a></li>
-                <li><a href="../index.html#contact">Contact Us</a></li>
-            </ul>
-            
-            <div class="hamburger">
-                <i class="fas fa-bars"></i>
-            </div>
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <img
+            src="../images/logo-white.webp"
+            alt="Rinjani Nature"
+            width="640"
+            height="223"
+            class="footer-logo"
+            loading="lazy"
+          />
+          <p>Guided treks on Mount Rinjani, Lombok, from Senaru and Sembalun.</p>
         </div>
-    </nav>
-
-    <section class="page-hero">
-        <div class="container">
-            <h1>Plan Your Trip to Lombok</h1>
-            <p>The Ultimate Guide for Dutch Travelers 2026</p>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li>
+              <a href="https://wa.me/6282341888797?text=Hello%20Rinjani%20Nature"
+                >WhatsApp +62 823 4188 8797</a
+              >
+            </li>
+            <li>
+              <a href="mailto:info.rinjaninature@gmail.com"
+                >info.rinjaninature@gmail.com</a
+              >
+            </li>
+            <li>Jalan Pariwisata, Senaru, Bayan, North Lombok 83354, Indonesia</li>
+          </ul>
         </div>
-    </section>
-
-    <section class="section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>Why Choose Lombok?</h2>
-                <div class="line"></div>
-                <p>The perfect mix of adventure and relaxation.</p>
-            </div>
-            
-            <div class="grid-3">
-                <div class="info-card">
-                    <h3><i class="fas fa-mountain"></i> Less Crowded than Bali</h3>
-                    <p>Enjoy authentic Indonesia. Lombok offers pristine beaches, traditional Sasak villages, and quieter roads compared to its neighbor, making it perfect for a relaxed holiday.</p>
-                </div>
-                <div class="info-card">
-                    <h3><i class="fas fa-hiking"></i> World-Class Trekking</h3>
-                    <p>Home to <strong>Mount Rinjani (3,726m)</strong>, one of the most spectacular volcano treks in Asia. A bucket-list experience for many Dutch outdoor enthusiasts.</p>
-                </div>
-                <div class="info-card">
-                    <h3><i class="fas fa-umbrella-beach"></i> The Gili Islands</h3>
-                    <p>Just a short boat ride away. No cars, crystal clear water, and turtles. The perfect place to recover after your Rinjani climb.</p>
-                </div>
-            </div>
+        <div>
+          <h2>Treks</h2>
+          <ul>
+            <li>
+              <a href="../packages/package-summit-lake.html">3D2N Summit and lake</a>
+            </li>
+            <li>
+              <a href="../packages/package-summit-attack.html">2D1N Sembalun summit</a>
+            </li>
+            <li>
+              <a href="../packages/package-crater-rim.html">2D1N Senaru crater rim</a>
+            </li>
+            <li>
+              <a href="../packages/package-4d3n-sembalun.html"
+                >4D3N Summit and lake camp</a
+              >
+            </li>
+          </ul>
         </div>
-    </section>
-
-    <section class="section-padding bg-light">
-        <div class="container">
-            <div class="section-header">
-                <h2>Logistics: Getting Here from NL</h2>
-                <div class="line"></div>
-            </div>
-
-            <div class="logistics-box">
-                <div class="logistics-img">
-                    <!-- Class diganti agar gambar terukur sempurna di area logistik -->
-                    <img src="../images/Trip-Lombok.jpg" alt="Trip to Lombok">
-                </div>
-                <div class="logistics-content">
-                    <h3>✈️ Flights from Amsterdam (AMS)</h3>
-                    <p>There are no direct flights to Lombok (LOP) from Europe. The best routes for Dutch travelers are:</p>
-                    <ul class="tips-list">
-                        <li><i class="fas fa-check"></i> <strong>Via Jakarta (CGK):</strong> Fly KLM or Garuda Indonesia to Jakarta, then take a domestic flight (2 hours) to Lombok.</li>
-                        <li><i class="fas fa-check"></i> <strong>Via Bali (DPS):</strong> Fly to Bali, then take a 30-minute flight or a fast boat (Padang Bai to Bangsal) to Lombok.</li>
-                        <li><i class="fas fa-check"></i> <strong>Via Singapore (SIN):</strong> Singapore Airlines offers connections to Lombok.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="grid-3">
-                <div class="info-card">
-                    <h3>🛂 Visa Requirements</h3>
-                    <p>Dutch citizens (and most EU nationals) can obtain a <strong>Visa on Arrival (VoA)</strong> at Lombok Airport. Cost is approx. €30-35 (IDR 500,000), valid for 30 days and extendable once.</p>
-                </div>
-                <div class="info-card">
-                    <h3>☀️ Best Time to Visit</h3>
-                    <p><strong>April – November (Dry Season):</strong> The best time for trekking Rinjani. July and August correspond with Dutch summer holidays, so booking in advance is essential.</p>
-                </div>
-                <div class="info-card">
-                    <h3>🔌 Travel Essentials</h3>
-                    <p>Indonesia uses 2-pin sockets (Type C/F), same as the Netherlands. Bring Reef-safe sunscreen and sturdy hiking boots if you plan to trek.</p>
-                </div>
-            </div>
+        <div>
+          <h2>Follow us</h2>
+          <ul>
+            <li>
+              <a
+                href="https://www.tripadvisor.com/Attraction_Review-g3475390-d26867022-Reviews-Rinjani_Nature-Senaru_Lombok_West_Nusa_Tenggara.html"
+                target="_blank"
+                rel="noopener"
+                >Tripadvisor</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.facebook.com/share/1CvHGH2sDf/"
+                target="_blank"
+                rel="noopener"
+                >Facebook</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/fanrinjani_hikking"
+                target="_blank"
+                rel="noopener"
+                >Instagram</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.tiktok.com/@rinjani_nature"
+                target="_blank"
+                rel="noopener"
+                >TikTok</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://youtube.com/@channelku77"
+                target="_blank"
+                rel="noopener"
+                >YouTube</a
+              >
+            </li>
+          </ul>
         </div>
-    </section>
-
-    <section class="section-padding">
-        <div class="container">
-            <div class="cta-box">
-                <h2>Need Help Planning Your Itinerary?</h2>
-                <p>Whether you want to combine Rinjani with the Gili Islands or explore the secret waterfalls of Northern Lombok, our local experts at Rinjani Nature are here to help.</p>
-                <a href="https://wa.me/6287820128581?text=Hello%20Rinjani%20Nature,%20I%20want%20to%20plan%20my%20trip!" class="cta-btn">Start Planning via WhatsApp</a>
-            </div>
-        </div>
-    </section>
-
-    <footer id="contact" class="footer-dark">
-        <div class="container">
-            <div class="footer-grid">
-                
-                <div class="footer-col brand-col">
-                    <img src="../images/logoexpedition.png" alt="RINJANI NATURE" class="footer-logo"> 
-                    <p class="trademark">merek dagang terdaftar</p>
-                    
-                    <div class="verified-section">
-                        <p class="verified-text">Verified Member of</p>
-                        <div class="verified-badges">
-                            <div style="background:white; padding:5px; display:inline-block; border-radius:4px;">
-                                <i class="fas fa-certificate" style="color: gold; font-size: 24px;"></i>
-                            </div>
-                        </div>
-                        <p class="association-name">
-                            APGI (Asosiasi Pemandu Gunung Indonesia)
-                        </p>
-                    </div>
-                </div>
-
-                <div class="footer-col contact-col">
-                    <h3>Kantor Pusat</h3>
-                    <p>Jalan Pariwisata Senaru, Bayan<br>Lombok Utara 83354, NTB</p>
-                    
-                    <ul class="contact-list">
-                        <li><i class="fa fa-envelope"></i> info.rinjaninature@gmail.com</li>
-                        <li><i class="fab fa-whatsapp"></i> +62 878 2012 8581</li>
-                    </ul>
-
-                    <div class="legal-info">
-                        <p><span>NIB</span> : 727297927428</p>
-                    </div>
-
-                    <div class="social-icons">
-                        <a href="https://www.facebook.com/share/1CvHGH2sDf/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-
-                <div class="footer-col links-col">
-                    <h3>Quick Links</h3>
-                    <ul class="footer-links">
-                        <li><a href="../index.html">Home</a></li>
-                        <li><a href="../index.html#packages">Packages</a></li>
-                        <li><a href="../index.html#info-section">Info</a></li>
-                        <li><a href="blog-list.html">Blog</a></li>
-                    </ul>
-                    <div class="payment-section" style="margin-top: 20px;">
-                        <p style="margin-bottom:10px;">Payment Methods:</p>
-                        <i class="fab fa-cc-visa" style="font-size:2rem; margin-right:10px;"></i>
-                        <i class="fab fa-cc-mastercard" style="font-size:2rem; margin-right:10px;"></i>
-                        <i class="fab fa-cc-paypal" style="font-size:2rem;"></i>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-        <div style="text-align: center; padding-top: 20px; border-top: 1px solid #444; margin-top: 20px;">
-            <p>&copy; 2026 Rinjani Nature. All Rights Reserved.</p>
-        </div>
+      </div>
+      <p class="wrap copyright">&copy; 2027 Rinjani Nature</p>
     </footer>
 
-    <a href="https://wa.me/6287820128581?text=Hello%20Rinjani%20Nature,%20I%20want%20to%20plan%20my%20trip!" class="float-wa" target="_blank">
-        <i class="fab fa-whatsapp my-float"></i>
-    </a>
-
-    <script>
-        const hamburger = document.querySelector('.hamburger');
-        const navLinks = document.querySelector('.nav-links');
-
-        if(hamburger) {
-            hamburger.addEventListener('click', () => {
-                navLinks.classList.toggle('active');
-            });
-        }
-    </script>
-
-</body>
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a
+      class="float-wa"
+      href="https://wa.me/6282341888797?text=Hello%20Rinjani%20Nature%2C%20I%20read%20your%20article%20%E2%80%9CPlan%20your%20trip%20to%20Lombok%E2%80%9D%20and%20have%20a%20question."
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+      ><svg
+        class="icon"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+      >
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+        /></svg
+    ></a>
+  </body>
 </html>
