@@ -30,6 +30,7 @@ if (form) {
       "Hello Rinjani Nature,",
       "My name is " + data.get("name"),
       "Trek: " + data.get("trek"),
+      "Option: " + data.get("option"),
       "Start date: " + (data.get("date") || "not decided yet"),
       "People: " + data.get("people"),
     ];
