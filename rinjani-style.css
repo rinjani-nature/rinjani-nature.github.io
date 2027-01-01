@@ -401,8 +401,7 @@ details p {
   height: 100%;
   object-fit: cover;
 }
-.gallery img:nth-child(2),
-.gallery img:nth-child(6) {
+.gallery img:nth-child(2) {
   grid-column: span 2;
 }
 .post-grid {
@@ -652,6 +651,31 @@ th {
   margin-top: 20px;
 }
 
+/* ========== 8B. PRICE PAGE ========== */
+.price-list {
+  margin: 28px 0 56px;
+  border-top: 1px solid var(--line);
+}
+.price-list li {
+  display: grid;
+  grid-template-columns: 1fr auto 220px;
+  gap: 32px;
+  align-items: center;
+  padding-block: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.price-list h2 {
+  margin-bottom: 6px;
+  font-size: 1.4rem;
+}
+.price-list h2 a {
+  color: inherit;
+}
+.price-lists .yes,
+.price-lists .no {
+  margin-top: 0;
+}
+
 /* ========== 9. FOOTER ========== */
 .site-footer {
   padding-block: 56px 28px;
@@ -786,6 +810,10 @@ th {
   .trek-price .price {
     font-size: 0.95rem;
     white-space: nowrap;
+  }
+  .price-list li {
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
   .hero {
     align-items: start;
