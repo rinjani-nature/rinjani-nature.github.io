@@ -827,6 +827,20 @@ th {
   margin-top: 10px;
 }
 
+.price-table td span {
+  display: block;
+  color: var(--grey);
+  font-size: 0.85rem;
+  font-weight: 400;
+  font-stretch: 100%;
+}
+.price-table td.none {
+  color: var(--grey);
+  font-size: 0.95rem;
+  font-weight: 400;
+  font-stretch: 100%;
+}
+
 /* ========== 9. FOOTER ========== */
 .site-footer {
   padding-block: 56px 28px;
@@ -1002,6 +1016,10 @@ th {
   }
   .price-table td {
     font-size: 1.2rem;
+  }
+  .price-table td span,
+  .price-table td.none {
+    font-size: 0.76rem;
   }
   .price-table tbody th {
     font-size: 0.92rem;
